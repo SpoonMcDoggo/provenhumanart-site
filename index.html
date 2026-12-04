@@ -5,9 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Proven Human Art</title>
 <meta name="description" content="Human-made Steam store art for indie games: capsule sets, key art and store GIFs, made by vetted human artists, with proof of process on every delivery.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Space Grotesk";src:url("fonts/SpaceGrotesk.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("fonts/Inter.woff") format("woff");font-weight:400 600;font-style:normal;font-display:swap}
+</style>
 <style>
 /* VOICE: plain, confident, honest; a small studio speaking for itself.
    IDEA: a notarised seal; the page behaves like a certificate of authenticity.
@@ -249,7 +251,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 </style>
 <footer>
   <div class="wrap">
-    <p>© 2026 Proven Human Art · California</p>
+    <p>© 2026 Proven Human Art · California · <a href="privacy.html">Privacy</a></p>
     <p>Steam is a trademark of Valve Corporation. Proven Human Art is not affiliated with Valve.</p>
   </div>
 </footer>
