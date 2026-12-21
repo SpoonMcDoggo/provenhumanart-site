@@ -22,7 +22,7 @@ p{margin:0}a{color:var(--ink)}a:focus-visible,.btn:focus-visible{outline:3px sol
 .band{padding:clamp(56px,8vw,104px) 0;border-top:1px solid var(--line)}
 .lede{color:var(--mute);max-width:62ch;margin-top:16px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid var(--ink)}
-.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.red{background:#C4361D;border-color:#C4361D;color:#fff}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -46,8 +46,8 @@ nav ul a[aria-current]{background:var(--ink);color:var(--bg)}
       Proven Human Art
     </a>
     <ul>
-      <li><a href="#make">What We Make</a></li>
       <li><a href="#proof">The Proof</a></li>
+      <li><a href="#make">What You Get</a></li>
       <li><a href="#artists">Artists</a></li>
       <li><a href="#about">About</a></li>
     </ul>
@@ -55,30 +55,20 @@ nav ul a[aria-current]{background:var(--ink);color:var(--bg)}
 </nav>
 
 <style>
-.hero{padding:clamp(48px,7vw,96px) 0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(40px,6vw,72px);letter-spacing:-.02em;line-height:1.02}
-.hero .lede{font-size:19px;margin-top:24px;max-width:54ch}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.status{margin-top:26px;display:flex;gap:10px;align-items:center;color:var(--mute);font-size:15px}
-.dot{width:10px;height:10px;border-radius:50%;background:var(--red);flex:none;box-shadow:0 0 0 5px rgba(229,72,45,.18)}
-.seal{width:100%;max-width:460px;justify-self:center;aspect-ratio:1}
+.hero{padding:clamp(48px,7vw,96px) 0 clamp(40px,5vw,64px);text-align:center}
+.seal{width:clamp(120px,14vw,168px);aspect-ratio:1;margin:0 auto}
 .seal svg{width:100%;height:100%;animation:turn 120s linear infinite}
 .seal .still{animation:none}
 @keyframes turn{to{transform:rotate(360deg)}}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.seal{max-width:240px;justify-self:start}}
+.kicker{margin-top:28px;color:var(--red);font:600 16px/1.4 "Space Grotesk",sans-serif}
+.hero h1{font-size:clamp(40px,6vw,72px);letter-spacing:-.02em;line-height:1.02;margin:16px auto 0;max-width:16ch}
+.hero .lede{font-size:19px;margin:24px auto 0;max-width:58ch}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px}
+.status{margin-top:24px;display:flex;gap:10px;align-items:center;justify-content:center;color:var(--mute);font-size:15px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--red);flex:none;box-shadow:0 0 0 5px rgba(229,72,45,.18)}
 </style>
 <header class="hero" id="top">
   <div class="wrap">
-    <div>
-      <h1>Your Steam capsule art, made by real artists. With proof.</h1>
-      <p class="lede">Proven Human Art makes Steam capsule art for indie games: one matched set, in every size Steam asks for, at a set price. Every piece is drawn by a vetted human artist, and every delivery comes with the sketches, layered files and credits to back it up.</p>
-      <div class="ctas">
-        <a class="btn red" href="#artists">Artists: we're hiring</a>
-        <a class="btn" href="mailto:joseph@provenhumanart.com?subject=Early%20list%3A%20Steam%20capsule%20art">Developers: join the early list</a>
-      </div>
-      <p class="status"><span class="dot" aria-hidden="true"></span>Now building our artist roster. First developer projects open in Q2 2027.</p>
-    </div>
     <div class="seal" role="img" aria-label="Proven Human Art seal: a fingerprint with a red check mark, ringed by the words Proven Human Art, drawn by human hands">
       <svg viewBox="0 0 512 512" aria-hidden="true">
         <defs><path id="ring" d="M 256,256 m -198,0 a 198,198 0 1,1 396,0 a 198,198 0 1,1 -396,0"/></defs>
@@ -87,46 +77,29 @@ nav ul a[aria-current]{background:var(--ink);color:var(--bg)}
         <text font-family="Space Grotesk, system-ui, sans-serif" font-size="25" font-weight="700" fill="#F2EDE4" letter-spacing="3"><textPath href="#ring" textLength="1236" lengthAdjust="spacing">PROVEN HUMAN ART • DRAWN BY HUMAN HANDS •</textPath></text>
       </svg>
     </div>
+    <p class="kicker">Every delivery comes with a Certificate of Human Authenticity</p>
+    <h1>Steam capsule art you can prove a human made.</h1>
+    <p class="lede">One matched set in every size Steam asks for, at a set price, drawn by a vetted human artist. The sketches, layered files and credits come with it.</p>
+    <div class="ctas">
+      <a class="btn red" href="mailto:joseph@provenhumanart.com?subject=Early%20list%3A%20Steam%20capsule%20art">Developers: join the early list</a>
+      <a class="btn" href="#artists">Artists: we're hiring</a>
+    </div>
+    <p class="status"><span class="dot" aria-hidden="true"></span>Now building our artist roster. First developer projects open in Q2 2027.</p>
   </div>
 </header>
 
 <style>
-.scale{container-type:inline-size;margin-top:40px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,36px)}
-.caps{--u:calc((100cqw - 2*clamp(20px,3vw,36px) - 84px)/3362);display:flex;flex-wrap:wrap;align-items:flex-end;gap:28px}
-.cap{width:calc(var(--w)*var(--u));flex:none}
-.cap i{display:block;aspect-ratio:var(--w)/var(--h);border:2px solid var(--ink);border-radius:4px;background:repeating-linear-gradient(135deg,transparent 0 9px,rgba(242,237,228,.06) 9px 10px)}
-.cap.first i{border-color:var(--red)}
-.cap b{display:block;margin-top:12px;font:700 16px/1.2 "Space Grotesk",sans-serif}
-.cap span{display:block;color:var(--mute);font:500 14px/1.4 "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
-.scale-note{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:15px;max-width:70ch}
-@media(max-width:700px){.caps{--u:calc((100cqw - 2*clamp(20px,3vw,36px) - 20px)/2152);gap:24px 20px}}
-</style>
-<section class="band" id="make">
-  <div class="wrap">
-    <h2>One matched set for your store page</h2>
-    <p class="lede">One art direction, one point of contact, one fixed price. Every capsule is sized for Steam's requirements and checked against its safe zones before it reaches you.</p>
-    <div class="scale">
-      <div class="caps">
-        <div class="cap" style="--w:1232;--h:706"><i></i><b>Main</b><span>1232 × 706</span></div>
-        <div class="cap first" style="--w:920;--h:430"><i></i><b>Header</b><span>920 × 430</span></div>
-        <div class="cap" style="--w:748;--h:896"><i></i><b>Vertical</b><span>748 × 896</span></div>
-        <div class="cap" style="--w:462;--h:174"><i></i><b>Small</b><span>462 × 174</span></div>
-      </div>
-      <p class="scale-note">Drawn to scale. The header, outlined in red, is the art players see first. Steam also shrinks your small capsule down to 184 × 69 and 120 × 45, so your logo has to read at a glance.</p>
-    </div>
-  </div>
-</section>
-
-<style>
-.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
-.doc{background:var(--ink);color:#16181d;border-radius:12px;padding:20px 20px 24px;position:relative}
+.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:36px;background:#d3ccbf;border-radius:16px;overflow:hidden}
+.proofband{padding:0 0 clamp(56px,8vw,104px)}
+.proofband h2{text-align:center}.proofband .lede{margin-left:auto;margin-right:auto;text-align:center}
+.doc{background:var(--ink);color:#16181d;padding:24px 24px 28px;position:relative}
 .doc svg{display:block;width:100%;height:auto;border-radius:8px;background:#e6e0d4}
 .doc h3{margin-top:18px}.doc p{color:#4a463f;font-size:16px;margin-top:8px}
 .stamp{position:absolute;top:12px;right:12px;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font:700 15px "Space Grotesk",sans-serif;display:grid;place-items:center}
-.note{margin-top:28px;color:var(--mute);max-width:70ch}
-@media(max-width:860px){.proof{grid-template-columns:1fr}.doc{max-width:520px}}
+.note{margin:28px auto 0;color:var(--mute);max-width:70ch;text-align:center;font-size:15px}
+@media(max-width:860px){.proof{grid-template-columns:1fr}}
 </style>
-<section class="band" id="proof">
+<section class="proofband" id="proof">
   <div class="wrap">
     <h2>Certifiably human-made</h2>
     <p class="lede">Players are quick to accuse games of using AI art, even games that never did. Every delivery includes a Certificate of Human Authenticity: the record of how your art was made, by whom.</p>
@@ -174,12 +147,43 @@ nav ul a[aria-current]{background:var(--ink);color:var(--bg)}
 </section>
 
 <style>
+.make{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:900px){.make{grid-template-columns:1fr}}
+.scale{container-type:inline-size;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,36px)}
+.caps{--u:calc((100cqw - 2*clamp(20px,3vw,36px) - 84px)/3362);display:flex;flex-wrap:wrap;align-items:flex-end;gap:28px}
+.cap{width:calc(var(--w)*var(--u));flex:none}
+.cap i{display:block;aspect-ratio:var(--w)/var(--h);border:2px solid var(--ink);border-radius:4px;background:repeating-linear-gradient(135deg,transparent 0 9px,rgba(242,237,228,.06) 9px 10px)}
+.cap.first i{border-color:var(--red)}
+.cap b{display:block;margin-top:12px;font:700 16px/1.2 "Space Grotesk",sans-serif}
+.cap span{display:block;color:var(--mute);font:500 14px/1.4 "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scale-note{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:15px;max-width:70ch}
+@media(max-width:700px){.caps{--u:calc((100cqw - 2*clamp(20px,3vw,36px) - 20px)/2152);gap:24px 20px}}
+</style>
+<section class="band" id="make">
+  <div class="wrap make">
+    <div>
+    <h2>One matched set for your store page</h2>
+    <p class="lede">One art direction, one point of contact, one fixed price. Every capsule is sized for Steam's requirements and checked against its safe zones before it reaches you.</p>
+    </div>
+    <div class="scale">
+      <div class="caps">
+        <div class="cap" style="--w:1232;--h:706"><i></i><b>Main</b><span>1232 × 706</span></div>
+        <div class="cap first" style="--w:920;--h:430"><i></i><b>Header</b><span>920 × 430</span></div>
+        <div class="cap" style="--w:748;--h:896"><i></i><b>Vertical</b><span>748 × 896</span></div>
+        <div class="cap" style="--w:462;--h:174"><i></i><b>Small</b><span>462 × 174</span></div>
+      </div>
+      <p class="scale-note">Drawn to scale. The header, outlined in red, is the art players see first. Steam also shrinks your small capsule down to 184 × 69 and 120 × 45, so your logo has to read at a glance.</p>
+    </div>
+  </div>
+</section>
+
+<style>
 .hire{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:36px;align-items:start}
 .terms{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .terms li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
 .terms b{font-family:"Space Grotesk",sans-serif}
 .terms span{color:var(--mute)}.terms em{font-style:normal;color:var(--ink);font-weight:600}
-.apply{background:var(--red);color:#fff;border-radius:14px;padding:28px}
+.apply{background:#C4361D;color:#fff;border-radius:14px;padding:28px}
 .apply h3{font-size:24px}.apply p{margin-top:12px}
 .apply .addr{font:700 clamp(18px,2.2vw,22px) "Space Grotesk",sans-serif;margin-top:18px;overflow-wrap:anywhere}
 .apply .addr a{color:#fff}
